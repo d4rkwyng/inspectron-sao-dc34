@@ -9,6 +9,7 @@ Soft obstacles: other nets' committed tracks — rippable.
 import heapq
 import math
 import sys
+from pathlib import Path
 
 import wx
 _app = wx.App(redirect=False)
@@ -16,7 +17,7 @@ _app = wx.App(redirect=False)
 import pcbnew
 from pcbnew import VECTOR2I, FromMM, ToMM
 
-BOARD_PATH = "/Users/woodd/GitHub/dc34-sao/hardware/dc34-sao.kicad_pcb"
+BOARD_PATH = str(Path(__file__).resolve().parent / "dc34-sao.kicad_pcb")
 STEP = 0.12
 CLEAR = 0.15
 TRACK_W = 0.2

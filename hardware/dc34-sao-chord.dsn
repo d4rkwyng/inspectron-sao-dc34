@@ -1,4 +1,4 @@
-(pcb "/Users/woodd/GitHub/dc34-sao/hardware/dc34-sao.dsn"
+(pcb "dc34-sao.dsn"
   (parser
     (string_quote ")
     (space_in_quoted_tokens on)
