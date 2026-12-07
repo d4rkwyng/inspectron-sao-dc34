@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/Users/woodd/GitHub/dc34-sao/hardware/dc34-sao.kicad_sch")
+		(source "dc34-sao.kicad_sch")
 		(date "2026-07-16T14:04:41")
 		(tool "Eeschema 10.0.4")
 		(sheet
@@ -4343,35 +4343,35 @@
 	(libraries
 		(library
 			(logical "Connector")
-			(uri "/Users/woodd/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Connector.kicad_sym")
+			(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Connector.kicad_sym")
 		)
 		(library
 			(logical "Connector_Generic")
-			(uri "/Users/woodd/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Connector_Generic.kicad_sym")
+			(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Connector_Generic.kicad_sym")
 		)
 		(library
 			(logical "Device")
-			(uri "/Users/woodd/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Device.kicad_sym")
+			(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Device.kicad_sym")
 		)
 		(library
 			(logical "MCU_RaspberryPi")
-			(uri "/Users/woodd/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/MCU_RaspberryPi.kicad_sym")
+			(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/MCU_RaspberryPi.kicad_sym")
 		)
 		(library
 			(logical "Memory_Flash")
-			(uri "/Users/woodd/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Memory_Flash.kicad_sym")
+			(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Memory_Flash.kicad_sym")
 		)
 		(library
 			(logical "Regulator_Linear")
-			(uri "/Users/woodd/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Regulator_Linear.kicad_sym")
+			(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Regulator_Linear.kicad_sym")
 		)
 		(library
 			(logical "Switch")
-			(uri "/Users/woodd/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Switch.kicad_sym")
+			(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Switch.kicad_sym")
 		)
 		(library
 			(logical "Transistor_FET")
-			(uri "/Users/woodd/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Transistor_FET.kicad_sym")
+			(uri "/Applications/KiCad/KiCad.app/Contents/SharedSupport/symbols/Transistor_FET.kicad_sym")
 		)
 	)
 	(nets
