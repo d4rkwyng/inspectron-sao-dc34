@@ -124,6 +124,9 @@ Prior SAOs: Mooncake (DC26), Mr. Meeseeks (DC26).
 Spec: DEF CON 34 SAO Spec Sheet. Inspiration: Video Button SAO
 (Ben Combee), TARS SAO (davedarko).
 
+Inspectron 34 is built with a combination of AI models, under d4rkwyng's
+direction, with review and tests before release.
+
 Code is MIT-licensed (see `LICENSE`). The meme GIFs are third-party
 content included as parody/homage for a non-commercial community badge;
 all trademarks and characters belong to their owners. Not affiliated with
